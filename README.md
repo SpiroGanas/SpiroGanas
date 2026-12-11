@@ -14,8 +14,7 @@ de-identify EHR, imaging and genomic data. M.S. Computer Science, Georgia Tech.
 ### Selected projects
 - Public-Health-Nursing-MCP-Server: Rust MCP server, 148 tools
 - ADHD_MCP: FHIR-based clinical decision-support MCP server with an evaluation harness
-- REDCap_to_Data_Warehouse: REDCap API to SQL Server ETL
-- MIMIC-on-SQL-Server and MIMIC3py: loading MIMIC-III into SQL Server and pandas
+- MIMIC3py: loading MIMIC-III into pandas
  
 ### Elsewhere
 Website: https://spiroganas.com  

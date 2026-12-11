@@ -12,9 +12,9 @@ de-identify EHR, imaging and genomic data. M.S. Computer Science, Georgia Tech.
 - AI tooling for healthcare: MCP servers built with Claude Code
  
 ### Selected projects
-- Public-Health-Nursing-MCP-Server: Rust MCP server, 148 tools
-- ADHD_MCP: FHIR-based clinical decision-support MCP server with an evaluation harness
-- MIMIC3py: loading MIMIC-III into pandas
+- [Public-Health-Nursing-MCP-Server](https://github.com/SpiroGanas/Public-Health-Nursing-MCP-Server): Rust MCP server, 148 tools
+- [ADHD_MCP](https://github.com/SpiroGanas/ADHD_MCP): FHIR-based clinical decision-support MCP server with an evaluation harness
+- [MIMIC3py](https://github.com/SpiroGanas/MIMIC3py): loading MIMIC-III into pandas
  
 ### Elsewhere
 Website: https://spiroganas.com  
